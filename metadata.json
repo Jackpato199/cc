@@ -1,0 +1,6 @@
+{
+  "name": "Simulador Vial COIP",
+  "description": "Aplicación web educativa para simular citaciones de tránsito del Ecuador según el Código Orgánico Integral Penal (COIP), con formulario interactivo, vista previa imprimible y quiz de evaluación.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
